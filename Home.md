@@ -1,6 +1,6 @@
 #### Welcome to the Clever Cat wiki! Here you will find general information on...
 
-### [🛠 How the Device was Constructed](#)
+### [🛠 How the Device was Constructed](https://github.com/eoinfennessy/clever-cat/wiki/Device-Construction)
 
 ### [🔮 Planned Project Improvements](#)
 
