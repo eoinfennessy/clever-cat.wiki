@@ -1,6 +1,4 @@
-# Welcome to the Clever Cat Wiki!
-
-#### This wiki contains general information on...
+#### Welcome to the Clever Cat wiki! Here you will find general information on...
 
 ### [🛠 How the Device was Constructed](#)
 
